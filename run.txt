@@ -1,0 +1,21 @@
+###################################################
+# HOW TO RUN THE FINANCIAL SENTIMENT ANALYSIS APP #
+###################################################
+
+# This is a full-stack project with three parts.
+# You need to run all three commands at the same time in three separate terminals.
+
+# --- Terminal 1: Python ML Service ---
+# Directory: /ml-service
+# Command 1: .\venv\Scripts\activate
+# Command 2: uvicorn main:app --reload
+
+# --- Terminal 2: Node.js Backend ---
+# Directory: /backend
+# Command: node server.js
+
+# --- Terminal 3: React Frontend ---
+# Directory: /frontend
+# Command: npm run dev
+
+# After running all three, open the localhost URL from the React Frontend terminal in your browser.
